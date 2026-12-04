@@ -2,7 +2,7 @@
   "schema_version": 2,
   "mode": "live",
   "source": "Tesouro Nacional · Tesouro Transparente",
-  "latest": "2026-12-01",
+  "latest": "2026-12-02",
   "entries": [
     {
       "date": "2026-01-02",
@@ -1042,6 +1042,11 @@
     {
       "date": "2026-12-01",
       "path": "data/tesouro/2026-12-01.json",
+      "schema_version": 2
+    },
+    {
+      "date": "2026-12-02",
+      "path": "data/tesouro/2026-12-02.json",
       "schema_version": 2
     }
   ]
