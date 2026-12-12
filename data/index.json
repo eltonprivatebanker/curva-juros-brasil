@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mode": "live",
   "source": "B3 (coleta e parsing via PYield)",
-  "latest": "2026-12-10",
+  "latest": "2026-12-11",
   "entries": [
     {
       "date": "2026-01-02",
@@ -1177,6 +1177,11 @@
     {
       "date": "2026-12-10",
       "path": "data/snapshots/2026-12-10.json",
+      "demo": false
+    },
+    {
+      "date": "2026-12-11",
+      "path": "data/snapshots/2026-12-11.json",
       "demo": false
     }
   ]
