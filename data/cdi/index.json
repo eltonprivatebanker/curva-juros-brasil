@@ -30,12 +30,12 @@
       "description": "Janelas iniciadas a partir de janeiro de 2005."
     }
   },
-  "generated_at": "2026-12-19T05:32:36-03:00",
+  "generated_at": "2026-12-22T06:31:32-03:00",
   "history_start": "1986-03-06",
-  "history_end": "2026-12-17",
-  "observations": 10205,
+  "history_end": "2026-12-18",
+  "observations": 10206,
   "latest_daily": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "daily_pct": 0.050788,
     "annualized_252_pct": 13.649989
   },
@@ -44,20 +44,20 @@
       "label": "6M",
       "business_days": 126,
       "latest": {
-        "start": "2026-06-19",
-        "end": "2026-12-17",
+        "start": "2026-06-22",
+        "end": "2026-12-18",
         "business_days": 126,
-        "accumulated_pct": 6.696877,
-        "annual_equivalent_pct": 13.842235
+        "accumulated_pct": 6.695018,
+        "annual_equivalent_pct": 13.838268
       },
       "distribution": {
-        "count": 10080,
+        "count": 10081,
         "min_pct": 1.899941,
-        "p25_pct": 11.000024,
+        "p25_pct": 11.000074,
         "median_pct": 14.899981,
-        "p75_pct": 32.262976,
+        "p75_pct": 32.260827,
         "max_pct": 32326.63686,
-        "mean_pct": 519.630114
+        "mean_pct": 519.579941
       },
       "series": [
         {
@@ -1981,27 +1981,27 @@
           "annual_equivalent_pct": 13.959198
         },
         {
-          "date": "2026-12-17",
-          "annual_equivalent_pct": 13.842235
+          "date": "2026-12-18",
+          "annual_equivalent_pct": 13.838268
         }
       ],
       "regimes": {
         "full": {
           "latest": {
-            "start": "2026-06-19",
-            "end": "2026-12-17",
+            "start": "2026-06-22",
+            "end": "2026-12-18",
             "business_days": 126,
-            "accumulated_pct": 6.696877,
-            "annual_equivalent_pct": 13.842235
+            "accumulated_pct": 6.695018,
+            "annual_equivalent_pct": 13.838268
           },
           "distribution": {
-            "count": 10080,
+            "count": 10081,
             "min_pct": 1.899941,
-            "p25_pct": 11.000024,
+            "p25_pct": 11.000074,
             "median_pct": 14.899981,
-            "p75_pct": 32.262976,
+            "p75_pct": 32.260827,
             "max_pct": 32326.63686,
-            "mean_pct": 519.630114
+            "mean_pct": 519.579941
           },
           "series": [
             {
@@ -3925,27 +3925,27 @@
               "annual_equivalent_pct": 13.959198
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.842235
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.838268
             }
           ]
         },
         "real": {
           "latest": {
-            "start": "2026-06-19",
-            "end": "2026-12-17",
+            "start": "2026-06-22",
+            "end": "2026-12-18",
             "business_days": 126,
-            "accumulated_pct": 6.696877,
-            "annual_equivalent_pct": 13.842235
+            "accumulated_pct": 6.695018,
+            "annual_equivalent_pct": 13.838268
           },
           "distribution": {
-            "count": 8022,
+            "count": 8023,
             "min_pct": 1.899941,
-            "p25_pct": 10.331498,
-            "median_pct": 13.458397,
-            "p75_pct": 18.553779,
+            "p25_pct": 10.332101,
+            "median_pct": 13.459022,
+            "p75_pct": 18.553609,
             "max_pct": 67.721974,
-            "mean_pct": 15.757693
+            "mean_pct": 15.757453
           },
           "series": [
             {
@@ -5477,27 +5477,27 @@
               "annual_equivalent_pct": 13.959198
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.842235
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.838268
             }
           ]
         },
         "targets": {
           "latest": {
-            "start": "2026-06-19",
-            "end": "2026-12-17",
+            "start": "2026-06-22",
+            "end": "2026-12-18",
             "business_days": 126,
-            "accumulated_pct": 6.696877,
-            "annual_equivalent_pct": 13.842235
+            "accumulated_pct": 6.695018,
+            "annual_equivalent_pct": 13.838268
           },
           "distribution": {
-            "count": 6774,
+            "count": 6775,
             "min_pct": 1.899941,
-            "p25_pct": 9.23531,
-            "median_pct": 12.233698,
-            "p75_pct": 15.196898,
+            "p25_pct": 9.236089,
+            "median_pct": 12.234525,
+            "p75_pct": 15.19214,
             "max_pct": 25.942417,
-            "mean_pct": 12.367992
+            "mean_pct": 12.368209
           },
           "series": [
             {
@@ -6793,27 +6793,27 @@
               "annual_equivalent_pct": 13.905659
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.842235
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.838268
             }
           ]
         },
         "recent": {
           "latest": {
-            "start": "2026-06-19",
-            "end": "2026-12-17",
+            "start": "2026-06-22",
+            "end": "2026-12-18",
             "business_days": 126,
-            "accumulated_pct": 6.696877,
-            "annual_equivalent_pct": 13.842235
+            "accumulated_pct": 6.695018,
+            "annual_equivalent_pct": 13.838268
           },
           "distribution": {
-            "count": 5388,
+            "count": 5389,
             "min_pct": 1.899941,
-            "p25_pct": 8.373774,
-            "median_pct": 11.181004,
-            "p75_pct": 13.513708,
+            "p25_pct": 8.374721,
+            "median_pct": 11.181156,
+            "p75_pct": 13.514817,
             "max_pct": 19.613155,
-            "mean_pct": 10.745597
+            "mean_pct": 10.746171
           },
           "series": [
             {
@@ -7845,8 +7845,8 @@
               "annual_equivalent_pct": 13.905659
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.842235
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.838268
             }
           ]
         }
@@ -7856,20 +7856,20 @@
       "label": "1A",
       "business_days": 252,
       "latest": {
-        "start": "2025-12-15",
-        "end": "2026-12-17",
+        "start": "2025-12-16",
+        "end": "2026-12-18",
         "business_days": 252,
-        "accumulated_pct": 14.273972,
-        "annual_equivalent_pct": 14.273972
+        "accumulated_pct": 14.269012,
+        "annual_equivalent_pct": 14.269012
       },
       "distribution": {
-        "count": 9954,
+        "count": 9955,
         "min_pct": 2.159163,
-        "p25_pct": 11.076473,
-        "median_pct": 14.825481,
-        "p75_pct": 30.47804,
+        "p25_pct": 11.076608,
+        "median_pct": 14.82547,
+        "p75_pct": 30.470715,
         "max_pct": 6611.09324,
-        "mean_pct": 370.948024
+        "mean_pct": 370.912194
       },
       "series": [
         {
@@ -9769,27 +9769,27 @@
           "annual_equivalent_pct": 14.373221
         },
         {
-          "date": "2026-12-17",
-          "annual_equivalent_pct": 14.273972
+          "date": "2026-12-18",
+          "annual_equivalent_pct": 14.269012
         }
       ],
       "regimes": {
         "full": {
           "latest": {
-            "start": "2025-12-15",
-            "end": "2026-12-17",
+            "start": "2025-12-16",
+            "end": "2026-12-18",
             "business_days": 252,
-            "accumulated_pct": 14.273972,
-            "annual_equivalent_pct": 14.273972
+            "accumulated_pct": 14.269012,
+            "annual_equivalent_pct": 14.269012
           },
           "distribution": {
-            "count": 9954,
+            "count": 9955,
             "min_pct": 2.159163,
-            "p25_pct": 11.076473,
-            "median_pct": 14.825481,
-            "p75_pct": 30.47804,
+            "p25_pct": 11.076608,
+            "median_pct": 14.82547,
+            "p75_pct": 30.470715,
             "max_pct": 6611.09324,
-            "mean_pct": 370.948024
+            "mean_pct": 370.912194
           },
           "series": [
             {
@@ -11689,27 +11689,27 @@
               "annual_equivalent_pct": 14.373221
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.273972
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.269012
             }
           ]
         },
         "real": {
           "latest": {
-            "start": "2025-12-15",
-            "end": "2026-12-17",
+            "start": "2025-12-16",
+            "end": "2026-12-18",
             "business_days": 252,
-            "accumulated_pct": 14.273972,
-            "annual_equivalent_pct": 14.273972
+            "accumulated_pct": 14.269012,
+            "annual_equivalent_pct": 14.269012
           },
           "distribution": {
-            "count": 7896,
+            "count": 7897,
             "min_pct": 2.159163,
-            "p25_pct": 10.110059,
-            "median_pct": 13.10277,
-            "p75_pct": 18.474934,
+            "p25_pct": 10.112026,
+            "median_pct": 13.103343,
+            "p75_pct": 18.474841,
             "max_pct": 64.305682,
-            "mean_pct": 15.405877
+            "mean_pct": 15.405734
           },
           "series": [
             {
@@ -13217,27 +13217,27 @@
               "annual_equivalent_pct": 14.373221
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.273972
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.269012
             }
           ]
         },
         "targets": {
           "latest": {
-            "start": "2025-12-15",
-            "end": "2026-12-17",
+            "start": "2025-12-16",
+            "end": "2026-12-18",
             "business_days": 252,
-            "accumulated_pct": 14.273972,
-            "annual_equivalent_pct": 14.273972
+            "accumulated_pct": 14.269012,
+            "annual_equivalent_pct": 14.269012
           },
           "distribution": {
-            "count": 6648,
+            "count": 6649,
             "min_pct": 2.159163,
-            "p25_pct": 9.300178,
-            "median_pct": 12.034445,
-            "p75_pct": 14.830455,
+            "p25_pct": 9.30049,
+            "median_pct": 12.035969,
+            "p75_pct": 14.830454,
             "max_pct": 24.021344,
-            "mean_pct": 12.284064
+            "mean_pct": 12.284362
           },
           "series": [
             {
@@ -14509,27 +14509,27 @@
               "annual_equivalent_pct": 14.328548
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.273972
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.269012
             }
           ]
         },
         "recent": {
           "latest": {
-            "start": "2025-12-15",
-            "end": "2026-12-17",
+            "start": "2025-12-16",
+            "end": "2026-12-18",
             "business_days": 252,
-            "accumulated_pct": 14.273972,
-            "annual_equivalent_pct": 14.273972
+            "accumulated_pct": 14.269012,
+            "annual_equivalent_pct": 14.269012
           },
           "distribution": {
-            "count": 5262,
+            "count": 5263,
             "min_pct": 2.159163,
-            "p25_pct": 8.335883,
-            "median_pct": 11.292555,
-            "p75_pct": 13.099679,
+            "p25_pct": 8.337562,
+            "median_pct": 11.29412,
+            "p75_pct": 13.101167,
             "max_pct": 19.086297,
-            "mean_pct": 10.595632
+            "mean_pct": 10.59633
           },
           "series": [
             {
@@ -15537,8 +15537,8 @@
               "annual_equivalent_pct": 14.328548
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.273972
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.269012
             }
           ]
         }
@@ -15548,20 +15548,20 @@
       "label": "2A",
       "business_days": 504,
       "latest": {
-        "start": "2024-12-13",
-        "end": "2026-12-17",
+        "start": "2024-12-16",
+        "end": "2026-12-18",
         "business_days": 504,
-        "accumulated_pct": 30.492215,
-        "annual_equivalent_pct": 14.233189
+        "accumulated_pct": 30.499096,
+        "annual_equivalent_pct": 14.236201
       },
       "distribution": {
-        "count": 9702,
+        "count": 9703,
         "min_pct": 3.276957,
-        "p25_pct": 10.719264,
-        "median_pct": 14.96011,
-        "p75_pct": 29.008049,
+        "p25_pct": 10.719319,
+        "median_pct": 14.951939,
+        "p75_pct": 29.007987,
         "max_pct": 3614.472865,
-        "mean_pct": 303.98249
+        "mean_pct": 303.952629
       },
       "series": [
         {
@@ -17413,27 +17413,27 @@
           "annual_equivalent_pct": 14.13443
         },
         {
-          "date": "2026-12-17",
-          "annual_equivalent_pct": 14.233189
+          "date": "2026-12-18",
+          "annual_equivalent_pct": 14.236201
         }
       ],
       "regimes": {
         "full": {
           "latest": {
-            "start": "2024-12-13",
-            "end": "2026-12-17",
+            "start": "2024-12-16",
+            "end": "2026-12-18",
             "business_days": 504,
-            "accumulated_pct": 30.492215,
-            "annual_equivalent_pct": 14.233189
+            "accumulated_pct": 30.499096,
+            "annual_equivalent_pct": 14.236201
           },
           "distribution": {
-            "count": 9702,
+            "count": 9703,
             "min_pct": 3.276957,
-            "p25_pct": 10.719264,
-            "median_pct": 14.96011,
-            "p75_pct": 29.008049,
+            "p25_pct": 10.719319,
+            "median_pct": 14.951939,
+            "p75_pct": 29.007987,
             "max_pct": 3614.472865,
-            "mean_pct": 303.98249
+            "mean_pct": 303.952629
           },
           "series": [
             {
@@ -19285,27 +19285,27 @@
               "annual_equivalent_pct": 14.13443
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.233189
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.236201
             }
           ]
         },
         "real": {
           "latest": {
-            "start": "2024-12-13",
-            "end": "2026-12-17",
+            "start": "2024-12-16",
+            "end": "2026-12-18",
             "business_days": 504,
-            "accumulated_pct": 30.492215,
-            "annual_equivalent_pct": 14.233189
+            "accumulated_pct": 30.499096,
+            "annual_equivalent_pct": 14.236201
           },
           "distribution": {
-            "count": 7644,
+            "count": 7645,
             "min_pct": 3.276957,
-            "p25_pct": 10.007185,
-            "median_pct": 12.522498,
-            "p75_pct": 17.756712,
+            "p25_pct": 10.007397,
+            "median_pct": 12.523847,
+            "p75_pct": 17.756536,
             "max_pct": 50.554165,
-            "mean_pct": 14.775326
+            "mean_pct": 14.775256
           },
           "series": [
             {
@@ -20765,27 +20765,27 @@
               "annual_equivalent_pct": 14.13443
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.233189
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.236201
             }
           ]
         },
         "targets": {
           "latest": {
-            "start": "2024-12-13",
-            "end": "2026-12-17",
+            "start": "2024-12-16",
+            "end": "2026-12-18",
             "business_days": 504,
-            "accumulated_pct": 30.492215,
-            "annual_equivalent_pct": 14.233189
+            "accumulated_pct": 30.499096,
+            "annual_equivalent_pct": 14.236201
           },
           "distribution": {
-            "count": 6396,
+            "count": 6397,
             "min_pct": 3.276957,
-            "p25_pct": 9.52674,
-            "median_pct": 11.990156,
-            "p75_pct": 14.198078,
+            "p25_pct": 9.527215,
+            "median_pct": 11.990266,
+            "p75_pct": 14.199933,
             "max_pct": 21.214096,
-            "mean_pct": 12.126367
+            "mean_pct": 12.126696
           },
           "series": [
             {
@@ -22009,27 +22009,27 @@
               "annual_equivalent_pct": 14.179774
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.233189
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.236201
             }
           ]
         },
         "recent": {
           "latest": {
-            "start": "2024-12-13",
-            "end": "2026-12-17",
+            "start": "2024-12-16",
+            "end": "2026-12-18",
             "business_days": 504,
-            "accumulated_pct": 30.492215,
-            "annual_equivalent_pct": 14.233189
+            "accumulated_pct": 30.499096,
+            "annual_equivalent_pct": 14.236201
           },
           "distribution": {
-            "count": 5010,
+            "count": 5011,
             "min_pct": 3.276957,
-            "p25_pct": 8.565897,
-            "median_pct": 10.811858,
-            "p75_pct": 12.436524,
+            "p25_pct": 8.565964,
+            "median_pct": 10.812752,
+            "p75_pct": 12.438658,
             "max_pct": 17.111372,
-            "mean_pct": 10.309027
+            "mean_pct": 10.309811
           },
           "series": [
             {
@@ -22989,8 +22989,8 @@
               "annual_equivalent_pct": 14.179774
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 14.233189
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 14.236201
             }
           ]
         }
@@ -23000,20 +23000,20 @@
       "label": "3A",
       "business_days": 756,
       "latest": {
-        "start": "2023-12-14",
-        "end": "2026-12-17",
+        "start": "2023-12-15",
+        "end": "2026-12-18",
         "business_days": 756,
-        "accumulated_pct": 44.590501,
-        "annual_equivalent_pct": 13.078469
+        "accumulated_pct": 44.600689,
+        "annual_equivalent_pct": 13.081125
       },
       "distribution": {
-        "count": 9450,
+        "count": 9451,
         "min_pct": 4.275809,
-        "p25_pct": 10.560926,
-        "median_pct": 15.038244,
-        "p75_pct": 27.418996,
+        "p25_pct": 10.560933,
+        "median_pct": 15.033196,
+        "p75_pct": 27.416113,
         "max_pct": 2526.86572,
-        "mean_pct": 269.98449
+        "mean_pct": 269.957308
       },
       "series": [
         {
@@ -24817,27 +24817,27 @@
           "annual_equivalent_pct": 13.038729
         },
         {
-          "date": "2026-12-17",
-          "annual_equivalent_pct": 13.078469
+          "date": "2026-12-18",
+          "annual_equivalent_pct": 13.081125
         }
       ],
       "regimes": {
         "full": {
           "latest": {
-            "start": "2023-12-14",
-            "end": "2026-12-17",
+            "start": "2023-12-15",
+            "end": "2026-12-18",
             "business_days": 756,
-            "accumulated_pct": 44.590501,
-            "annual_equivalent_pct": 13.078469
+            "accumulated_pct": 44.600689,
+            "annual_equivalent_pct": 13.081125
           },
           "distribution": {
-            "count": 9450,
+            "count": 9451,
             "min_pct": 4.275809,
-            "p25_pct": 10.560926,
-            "median_pct": 15.038244,
-            "p75_pct": 27.418996,
+            "p25_pct": 10.560933,
+            "median_pct": 15.033196,
+            "p75_pct": 27.416113,
             "max_pct": 2526.86572,
-            "mean_pct": 269.98449
+            "mean_pct": 269.957308
           },
           "series": [
             {
@@ -26641,27 +26641,27 @@
               "annual_equivalent_pct": 13.038729
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.078469
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.081125
             }
           ]
         },
         "real": {
           "latest": {
-            "start": "2023-12-14",
-            "end": "2026-12-17",
+            "start": "2023-12-15",
+            "end": "2026-12-18",
             "business_days": 756,
-            "accumulated_pct": 44.590501,
-            "annual_equivalent_pct": 13.078469
+            "accumulated_pct": 44.600689,
+            "annual_equivalent_pct": 13.081125
           },
           "distribution": {
-            "count": 7392,
+            "count": 7393,
             "min_pct": 4.275809,
-            "p25_pct": 9.858443,
-            "median_pct": 12.442996,
-            "p75_pct": 19.069255,
+            "p25_pct": 9.858999,
+            "median_pct": 12.443063,
+            "p75_pct": 19.066858,
             "max_pct": 40.834778,
-            "mean_pct": 14.426927
+            "mean_pct": 14.426745
           },
           "series": [
             {
@@ -28073,27 +28073,27 @@
               "annual_equivalent_pct": 13.038729
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.078469
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.081125
             }
           ]
         },
         "targets": {
           "latest": {
-            "start": "2023-12-14",
-            "end": "2026-12-17",
+            "start": "2023-12-15",
+            "end": "2026-12-18",
             "business_days": 756,
-            "accumulated_pct": 44.590501,
-            "annual_equivalent_pct": 13.078469
+            "accumulated_pct": 44.600689,
+            "annual_equivalent_pct": 13.081125
           },
           "distribution": {
-            "count": 6144,
+            "count": 6145,
             "min_pct": 4.275809,
-            "p25_pct": 9.41363,
-            "median_pct": 11.353052,
-            "p75_pct": 13.863883,
+            "p25_pct": 9.41382,
+            "median_pct": 11.353648,
+            "p75_pct": 13.861667,
             "max_pct": 19.935864,
-            "mean_pct": 11.990364
+            "mean_pct": 11.990541
           },
           "series": [
             {
@@ -29269,27 +29269,27 @@
               "annual_equivalent_pct": 13.056611
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.078469
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.081125
             }
           ]
         },
         "recent": {
           "latest": {
-            "start": "2023-12-14",
-            "end": "2026-12-17",
+            "start": "2023-12-15",
+            "end": "2026-12-18",
             "business_days": 756,
-            "accumulated_pct": 44.590501,
-            "annual_equivalent_pct": 13.078469
+            "accumulated_pct": 44.600689,
+            "annual_equivalent_pct": 13.081125
           },
           "distribution": {
-            "count": 4758,
+            "count": 4759,
             "min_pct": 4.275809,
-            "p25_pct": 9.10033,
-            "median_pct": 10.585824,
-            "p75_pct": 12.265951,
+            "p25_pct": 9.100584,
+            "median_pct": 10.587249,
+            "p75_pct": 12.266358,
             "max_pct": 15.339625,
-            "mean_pct": 10.11169
+            "mean_pct": 10.112314
           },
           "series": [
             {
@@ -30201,8 +30201,8 @@
               "annual_equivalent_pct": 13.056611
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 13.078469
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 13.081125
             }
           ]
         }
@@ -30212,20 +30212,20 @@
       "label": "5A",
       "business_days": 1260,
       "latest": {
-        "start": "2021-12-13",
-        "end": "2026-12-17",
+        "start": "2021-12-14",
+        "end": "2026-12-18",
         "business_days": 1260,
-        "accumulated_pct": 83.770363,
-        "annual_equivalent_pct": 12.941901
+        "accumulated_pct": 83.799828,
+        "annual_equivalent_pct": 12.945523
       },
       "distribution": {
-        "count": 8946,
+        "count": 8947,
         "min_pct": 5.810172,
-        "p25_pct": 10.338783,
-        "median_pct": 14.810548,
-        "p75_pct": 30.064333,
+        "p25_pct": 10.339053,
+        "median_pct": 14.809106,
+        "p75_pct": 30.055563,
         "max_pct": 2169.128729,
-        "mean_pct": 224.065124
+        "mean_pct": 224.041527
       },
       "series": [
         {
@@ -31933,27 +31933,27 @@
           "annual_equivalent_pct": 12.847186
         },
         {
-          "date": "2026-12-17",
-          "annual_equivalent_pct": 12.941901
+          "date": "2026-12-18",
+          "annual_equivalent_pct": 12.945523
         }
       ],
       "regimes": {
         "full": {
           "latest": {
-            "start": "2021-12-13",
-            "end": "2026-12-17",
+            "start": "2021-12-14",
+            "end": "2026-12-18",
             "business_days": 1260,
-            "accumulated_pct": 83.770363,
-            "annual_equivalent_pct": 12.941901
+            "accumulated_pct": 83.799828,
+            "annual_equivalent_pct": 12.945523
           },
           "distribution": {
-            "count": 8946,
+            "count": 8947,
             "min_pct": 5.810172,
-            "p25_pct": 10.338783,
-            "median_pct": 14.810548,
-            "p75_pct": 30.064333,
+            "p25_pct": 10.339053,
+            "median_pct": 14.809106,
+            "p75_pct": 30.055563,
             "max_pct": 2169.128729,
-            "mean_pct": 224.065124
+            "mean_pct": 224.041527
           },
           "series": [
             {
@@ -33661,27 +33661,27 @@
               "annual_equivalent_pct": 12.847186
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 12.941901
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 12.945523
             }
           ]
         },
         "real": {
           "latest": {
-            "start": "2021-12-13",
-            "end": "2026-12-17",
+            "start": "2021-12-14",
+            "end": "2026-12-18",
             "business_days": 1260,
-            "accumulated_pct": 83.770363,
-            "annual_equivalent_pct": 12.941901
+            "accumulated_pct": 83.799828,
+            "annual_equivalent_pct": 12.945523
           },
           "distribution": {
-            "count": 6888,
+            "count": 6889,
             "min_pct": 5.810172,
-            "p25_pct": 9.793942,
-            "median_pct": 11.193079,
-            "p75_pct": 18.651342,
+            "p25_pct": 9.794322,
+            "median_pct": 11.193241,
+            "p75_pct": 18.651131,
             "max_pct": 36.009723,
-            "mean_pct": 13.904275
+            "mean_pct": 13.904136
           },
           "series": [
             {
@@ -34997,27 +34997,27 @@
               "annual_equivalent_pct": 12.847186
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 12.941901
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 12.945523
             }
           ]
         },
         "targets": {
           "latest": {
-            "start": "2021-12-13",
-            "end": "2026-12-17",
+            "start": "2021-12-14",
+            "end": "2026-12-18",
             "business_days": 1260,
-            "accumulated_pct": 83.770363,
-            "annual_equivalent_pct": 12.941901
+            "accumulated_pct": 83.799828,
+            "annual_equivalent_pct": 12.945523
           },
           "distribution": {
-            "count": 5640,
+            "count": 5641,
             "min_pct": 5.810172,
-            "p25_pct": 9.505703,
-            "median_pct": 10.821756,
-            "p75_pct": 13.444787,
+            "p25_pct": 9.505888,
+            "median_pct": 10.822174,
+            "p75_pct": 13.442875,
             "max_pct": 19.054991,
-            "mean_pct": 11.620732
+            "mean_pct": 11.620967
           },
           "series": [
             {
@@ -36097,27 +36097,27 @@
               "annual_equivalent_pct": 12.890914
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 12.941901
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 12.945523
             }
           ]
         },
         "recent": {
           "latest": {
-            "start": "2021-12-13",
-            "end": "2026-12-17",
+            "start": "2021-12-14",
+            "end": "2026-12-18",
             "business_days": 1260,
-            "accumulated_pct": 83.770363,
-            "annual_equivalent_pct": 12.941901
+            "accumulated_pct": 83.799828,
+            "annual_equivalent_pct": 12.945523
           },
           "distribution": {
-            "count": 4254,
+            "count": 4255,
             "min_pct": 5.810172,
-            "p25_pct": 8.543159,
-            "median_pct": 10.229306,
-            "p75_pct": 11.085306,
+            "p25_pct": 8.543305,
+            "median_pct": 10.229687,
+            "p75_pct": 11.086015,
             "max_pct": 13.621235,
-            "mean_pct": 9.782052
+            "mean_pct": 9.782795
           },
           "series": [
             {
@@ -36933,8 +36933,8 @@
               "annual_equivalent_pct": 12.890914
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 12.941901
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 12.945523
             }
           ]
         }
@@ -36944,20 +36944,20 @@
       "label": "7A",
       "business_days": 1764,
       "latest": {
-        "start": "2019-12-06",
-        "end": "2026-12-17",
+        "start": "2019-12-09",
+        "end": "2026-12-18",
         "business_days": 1764,
-        "accumulated_pct": 96.752511,
-        "annual_equivalent_pct": 10.151043
+        "accumulated_pct": 96.815073,
+        "annual_equivalent_pct": 10.156045
       },
       "distribution": {
-        "count": 8442,
+        "count": 8443,
         "min_pct": 7.777455,
-        "p25_pct": 10.129558,
-        "median_pct": 15.000193,
-        "p75_pct": 28.840846,
+        "p25_pct": 10.129637,
+        "median_pct": 14.995536,
+        "p75_pct": 28.835765,
         "max_pct": 1582.963071,
-        "mean_pct": 181.822775
+        "mean_pct": 181.802443
       },
       "series": [
         {
@@ -38569,27 +38569,27 @@
           "annual_equivalent_pct": 10.051033
         },
         {
-          "date": "2026-12-17",
-          "annual_equivalent_pct": 10.151043
+          "date": "2026-12-18",
+          "annual_equivalent_pct": 10.156045
         }
       ],
       "regimes": {
         "full": {
           "latest": {
-            "start": "2019-12-06",
-            "end": "2026-12-17",
+            "start": "2019-12-09",
+            "end": "2026-12-18",
             "business_days": 1764,
-            "accumulated_pct": 96.752511,
-            "annual_equivalent_pct": 10.151043
+            "accumulated_pct": 96.815073,
+            "annual_equivalent_pct": 10.156045
           },
           "distribution": {
-            "count": 8442,
+            "count": 8443,
             "min_pct": 7.777455,
-            "p25_pct": 10.129558,
-            "median_pct": 15.000193,
-            "p75_pct": 28.840846,
+            "p25_pct": 10.129637,
+            "median_pct": 14.995536,
+            "p75_pct": 28.835765,
             "max_pct": 1582.963071,
-            "mean_pct": 181.822775
+            "mean_pct": 181.802443
           },
           "series": [
             {
@@ -40201,27 +40201,27 @@
               "annual_equivalent_pct": 10.051033
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 10.151043
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 10.156045
             }
           ]
         },
         "real": {
           "latest": {
-            "start": "2019-12-06",
-            "end": "2026-12-17",
+            "start": "2019-12-09",
+            "end": "2026-12-18",
             "business_days": 1764,
-            "accumulated_pct": 96.752511,
-            "annual_equivalent_pct": 10.151043
+            "accumulated_pct": 96.815073,
+            "annual_equivalent_pct": 10.156045
           },
           "distribution": {
-            "count": 6384,
+            "count": 6385,
             "min_pct": 7.777455,
-            "p25_pct": 9.679356,
-            "median_pct": 10.877198,
-            "p75_pct": 17.465105,
+            "p25_pct": 9.679729,
+            "median_pct": 10.876804,
+            "p75_pct": 17.464318,
             "max_pct": 30.430675,
-            "mean_pct": 13.54439
+            "mean_pct": 13.54386
           },
           "series": [
             {
@@ -41441,27 +41441,27 @@
               "annual_equivalent_pct": 10.051033
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 10.151043
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 10.156045
             }
           ]
         },
         "targets": {
           "latest": {
-            "start": "2019-12-06",
-            "end": "2026-12-17",
+            "start": "2019-12-09",
+            "end": "2026-12-18",
             "business_days": 1764,
-            "accumulated_pct": 96.752511,
-            "annual_equivalent_pct": 10.151043
+            "accumulated_pct": 96.815073,
+            "annual_equivalent_pct": 10.156045
           },
           "distribution": {
-            "count": 5136,
+            "count": 5137,
             "min_pct": 7.777455,
-            "p25_pct": 9.080227,
-            "median_pct": 10.280848,
-            "p75_pct": 13.079812,
+            "p25_pct": 9.080738,
+            "median_pct": 10.28072,
+            "p75_pct": 13.079337,
             "max_pct": 18.569942,
-            "mean_pct": 11.334582
+            "mean_pct": 11.334353
           },
           "series": [
             {
@@ -42445,27 +42445,27 @@
               "annual_equivalent_pct": 10.096026
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 10.151043
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 10.156045
             }
           ]
         },
         "recent": {
           "latest": {
-            "start": "2019-12-06",
-            "end": "2026-12-17",
+            "start": "2019-12-09",
+            "end": "2026-12-18",
             "business_days": 1764,
-            "accumulated_pct": 96.752511,
-            "annual_equivalent_pct": 10.151043
+            "accumulated_pct": 96.815073,
+            "annual_equivalent_pct": 10.156045
           },
           "distribution": {
-            "count": 3750,
+            "count": 3751,
             "min_pct": 7.777455,
-            "p25_pct": 8.295436,
-            "median_pct": 9.956628,
-            "p75_pct": 10.469281,
+            "p25_pct": 8.296017,
+            "median_pct": 9.9573,
+            "p75_pct": 10.468573,
             "max_pct": 12.790878,
-            "mean_pct": 9.65055
+            "mean_pct": 9.650684
           },
           "series": [
             {
@@ -43185,8 +43185,8 @@
               "annual_equivalent_pct": 10.096026
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 10.151043
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 10.156045
             }
           ]
         }
@@ -43196,20 +43196,20 @@
       "label": "10A",
       "business_days": 2520,
       "latest": {
-        "start": "2016-12-02",
-        "end": "2026-12-17",
+        "start": "2016-12-05",
+        "end": "2026-12-18",
         "business_days": 2520,
-        "accumulated_pct": 145.764248,
-        "annual_equivalent_pct": 9.408703
+        "accumulated_pct": 145.76442,
+        "annual_equivalent_pct": 9.408711
       },
       "distribution": {
-        "count": 7686,
+        "count": 7687,
         "min_pct": 8.365357,
-        "p25_pct": 10.055162,
-        "median_pct": 15.022245,
-        "p75_pct": 62.124327,
+        "p25_pct": 10.053757,
+        "median_pct": 15.020935,
+        "p75_pct": 62.069471,
         "max_pct": 766.300938,
-        "mean_pct": 108.978339
+        "mean_pct": 108.965386
       },
       "series": [
         {
@@ -44677,27 +44677,27 @@
           "annual_equivalent_pct": 9.410364
         },
         {
-          "date": "2026-12-17",
-          "annual_equivalent_pct": 9.408703
+          "date": "2026-12-18",
+          "annual_equivalent_pct": 9.408711
         }
       ],
       "regimes": {
         "full": {
           "latest": {
-            "start": "2016-12-02",
-            "end": "2026-12-17",
+            "start": "2016-12-05",
+            "end": "2026-12-18",
             "business_days": 2520,
-            "accumulated_pct": 145.764248,
-            "annual_equivalent_pct": 9.408703
+            "accumulated_pct": 145.76442,
+            "annual_equivalent_pct": 9.408711
           },
           "distribution": {
-            "count": 7686,
+            "count": 7687,
             "min_pct": 8.365357,
-            "p25_pct": 10.055162,
-            "median_pct": 15.022245,
-            "p75_pct": 62.124327,
+            "p25_pct": 10.053757,
+            "median_pct": 15.020935,
+            "p75_pct": 62.069471,
             "max_pct": 766.300938,
-            "mean_pct": 108.978339
+            "mean_pct": 108.965386
           },
           "series": [
             {
@@ -46165,27 +46165,27 @@
               "annual_equivalent_pct": 9.410364
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 9.408703
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 9.408711
             }
           ]
         },
         "real": {
           "latest": {
-            "start": "2016-12-02",
-            "end": "2026-12-17",
+            "start": "2016-12-05",
+            "end": "2026-12-18",
             "business_days": 2520,
-            "accumulated_pct": 145.764248,
-            "annual_equivalent_pct": 9.408703
+            "accumulated_pct": 145.76442,
+            "annual_equivalent_pct": 9.408711
           },
           "distribution": {
-            "count": 5628,
+            "count": 5629,
             "min_pct": 8.365357,
-            "p25_pct": 9.409908,
-            "median_pct": 11.249913,
-            "p75_pct": 15.966151,
+            "p25_pct": 9.409856,
+            "median_pct": 11.248905,
+            "p75_pct": 15.965129,
             "max_pct": 27.151087,
-            "mean_pct": 13.328866
+            "mean_pct": 13.32817
           },
           "series": [
             {
@@ -47261,27 +47261,27 @@
               "annual_equivalent_pct": 9.410364
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 9.408703
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 9.408711
             }
           ]
         },
         "targets": {
           "latest": {
-            "start": "2016-12-02",
-            "end": "2026-12-17",
+            "start": "2016-12-05",
+            "end": "2026-12-18",
             "business_days": 2520,
-            "accumulated_pct": 145.764248,
-            "annual_equivalent_pct": 9.408703
+            "accumulated_pct": 145.76442,
+            "annual_equivalent_pct": 9.408711
           },
           "distribution": {
-            "count": 4380,
+            "count": 4381,
             "min_pct": 8.365357,
-            "p25_pct": 9.304002,
-            "median_pct": 10.714422,
-            "p75_pct": 12.310399,
+            "p25_pct": 9.304007,
+            "median_pct": 10.71347,
+            "p75_pct": 12.309472,
             "max_pct": 16.637498,
-            "mean_pct": 11.187874
+            "mean_pct": 11.187468
           },
           "series": [
             {
@@ -48121,27 +48121,27 @@
               "annual_equivalent_pct": 9.409574
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 9.408703
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 9.408711
             }
           ]
         },
         "recent": {
           "latest": {
-            "start": "2016-12-02",
-            "end": "2026-12-17",
+            "start": "2016-12-05",
+            "end": "2026-12-18",
             "business_days": 2520,
-            "accumulated_pct": 145.764248,
-            "annual_equivalent_pct": 9.408703
+            "accumulated_pct": 145.76442,
+            "annual_equivalent_pct": 9.408711
           },
           "distribution": {
-            "count": 2994,
+            "count": 2995,
             "min_pct": 8.365357,
-            "p25_pct": 9.236132,
-            "median_pct": 9.417239,
-            "p75_pct": 10.811881,
+            "p25_pct": 9.236454,
+            "median_pct": 9.417192,
+            "p75_pct": 10.811455,
             "max_pct": 11.663585,
-            "mean_pct": 9.808344
+            "mean_pct": 9.80821
           },
           "series": [
             {
@@ -48717,8 +48717,8 @@
               "annual_equivalent_pct": 9.409574
             },
             {
-              "date": "2026-12-17",
-              "annual_equivalent_pct": 9.408703
+              "date": "2026-12-18",
+              "annual_equivalent_pct": 9.408711
             }
           ]
         }
