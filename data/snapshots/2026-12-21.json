@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "source": "B3 (coleta e parsing via PYield)",
+  "demo": false,
+  "generated_at": "2026-12-22T04:51:53-03:00",
+  "contracts": [
+    {
+      "ticker": "DI1F27",
+      "maturity": "2027-01-04",
+      "business_days": 8,
+      "rate": 0.13654,
+      "rate_pct": 13.654,
+      "open_interest": 8820567,
+      "trades": 1071,
+      "financial_volume": 14130370343.31
+    },
+    {
+      "ticker": "DI1G27",
+      "maturity": "2027-02-01",
+      "business_days": 28,
+      "rate": 0.13662,
+      "rate_pct": 13.662,
+      "open_interest": 1165281,
+      "trades": 466,
+      "financial_volume": 18006779318.73
+    },
+    {
+      "ticker": "DI1H27",
+      "maturity": "2027-03-01",
+      "business_days": 46,
+      "rate": 0.13662,
+      "rate_pct": 13.662,
+      "open_interest": 592872,
+      "trades": 801,
+      "financial_volume": 14707180918.78
+    },
+    {
+      "ticker": "DI1J27",
+      "maturity": "2027-04-01",
+      "business_days": 68,
+      "rate": 0.13674,
+      "rate_pct": 13.674,
+      "open_interest": 3345453,
+      "trades": 2760,
+      "financial_volume": 20957748353.02
+    },
+    {
+      "ticker": "DI1K27",
+      "maturity": "2027-05-03",
+      "business_days": 89,
+      "rate": 0.1367,
+      "rate_pct": 13.67,
+      "open_interest": 404513,
+      "trades": 91,
+      "financial_volume": 566864102.9
+    },
+    {
+      "ticker": "DI1M27",
+      "maturity": "2027-06-01",
+      "business_days": 109,
+      "rate": 0.13667,
+      "rate_pct": 13.667,
+      "open_interest": 213868,
+      "trades": 905,
+      "financial_volume": 848542629.24
+    },
+    {
+      "ticker": "DI1N27",
+      "maturity": "2027-07-01",
+      "business_days": 131,
+      "rate": 0.13675,
+      "rate_pct": 13.675,
+      "open_interest": 3382164,
+      "trades": 6188,
+      "financial_volume": 14532952507.75
+    },
+    {
+      "ticker": "DI1Q27",
+      "maturity": "2027-08-02",
+      "business_days": 153,
+      "rate": 0.13665,
+      "rate_pct": 13.665,
+      "open_interest": 165718,
+      "trades": 1,
+      "financial_volume": 4164092.1
+    },
+    {
+      "ticker": "DI1U27",
+      "maturity": "2027-09-01",
+      "business_days": 175,
+      "rate": 0.13651,
+      "rate_pct": 13.651,
+      "open_interest": 132537,
+      "trades": 4,
+      "financial_volume": 27359134.14
+    },
+    {
+      "ticker": "DI1V27",
+      "maturity": "2027-10-01",
+      "business_days": 196,
+      "rate": 0.13642,
+      "rate_pct": 13.642,
+      "open_interest": 1424725,
+      "trades": 5266,
+      "financial_volume": 4787054763.5
+    },
+    {
+      "ticker": "DI1X27",
+      "maturity": "2027-11-01",
+      "business_days": 216,
+      "rate": 0.13606,
+      "rate_pct": 13.606,
+      "open_interest": 131990,
+      "trades": 283,
+      "financial_volume": 49932403.97
+    },
+    {
+      "ticker": "DI1Z27",
+      "maturity": "2027-12-01",
+      "business_days": 236,
+      "rate": 0.13599,
+      "rate_pct": 13.599,
+      "open_interest": 172910,
+      "trades": 354,
+      "financial_volume": 519450203.98
+    },
+    {
+      "ticker": "DI1F28",
+      "maturity": "2028-01-03",
+      "business_days": 259,
+      "rate": 0.13574,
+      "rate_pct": 13.574,
+      "open_interest": 5237952,
+      "trades": 18901,
+      "financial_volume": 28505378203.59
+    },
+    {
+      "ticker": "DI1J28",
+      "maturity": "2028-04-03",
+      "business_days": 322,
+      "rate": 0.13528,
+      "rate_pct": 13.528,
+      "open_interest": 732905,
+      "trades": 2543,
+      "financial_volume": 1361826137.21
+    },
+    {
+      "ticker": "DI1N28",
+      "maturity": "2028-07-03",
+      "business_days": 383,
+      "rate": 0.13485,
+      "rate_pct": 13.485,
+      "open_interest": 1032857,
+      "trades": 15033,
+      "financial_volume": 4613088461.17
+    },
+    {
+      "ticker": "DI1V28",
+      "maturity": "2028-10-02",
+      "business_days": 447,
+      "rate": 0.13469,
+      "rate_pct": 13.469,
+      "open_interest": 783262,
+      "trades": 1986,
+      "financial_volume": 742414107.64
+    },
+    {
+      "ticker": "DI1X28",
+      "maturity": "2028-11-01",
+      "business_days": 468,
+      "rate": 0.13458,
+      "rate_pct": 13.458,
+      "open_interest": 53305,
+      "trades": 1025,
+      "financial_volume": 200508977.84
+    },
+    {
+      "ticker": "DI1Z28",
+      "maturity": "2028-12-01",
+      "business_days": 487,
+      "rate": 0.13459,
+      "rate_pct": 13.459,
+      "open_interest": 55847,
+      "trades": 652,
+      "financial_volume": 320619638.4
+    },
+    {
+      "ticker": "DI1F29",
+      "maturity": "2029-01-02",
+      "business_days": 507,
+      "rate": 0.13471,
+      "rate_pct": 13.471,
+      "open_interest": 3841170,
+      "trades": 40102,
+      "financial_volume": 22868923317.26
+    },
+    {
+      "ticker": "DI1J29",
+      "maturity": "2029-04-02",
+      "business_days": 568,
+      "rate": 0.13511,
+      "rate_pct": 13.511,
+      "open_interest": 268035,
+      "trades": 783,
+      "financial_volume": 720796664.54
+    },
+    {
+      "ticker": "DI1N29",
+      "maturity": "2029-07-02",
+      "business_days": 631,
+      "rate": 0.13546,
+      "rate_pct": 13.546,
+      "open_interest": 2580853,
+      "trades": 8533,
+      "financial_volume": 2473987681.89
+    },
+    {
+      "ticker": "DI1V29",
+      "maturity": "2029-10-01",
+      "business_days": 695,
+      "rate": 0.13566,
+      "rate_pct": 13.566,
+      "open_interest": 182068,
+      "trades": 156,
+      "financial_volume": 96021184.4
+    },
+    {
+      "ticker": "DI1X29",
+      "maturity": "2029-11-01",
+      "business_days": 717,
+      "rate": 0.1357,
+      "rate_pct": 13.57,
+      "open_interest": 19293,
+      "trades": 1,
+      "financial_volume": 347599.55
+    },
+    {
+      "ticker": "DI1Z29",
+      "maturity": "2029-12-03",
+      "business_days": 736,
+      "rate": 0.13571,
+      "rate_pct": 13.571,
+      "open_interest": 19903,
+      "trades": 28,
+      "financial_volume": 16861569.91
+    },
+    {
+      "ticker": "DI1F30",
+      "maturity": "2030-01-02",
+      "business_days": 756,
+      "rate": 0.13586,
+      "rate_pct": 13.586,
+      "open_interest": 1948575,
+      "trades": 18690,
+      "financial_volume": 9252524472.48
+    },
+    {
+      "ticker": "DI1J30",
+      "maturity": "2030-04-01",
+      "business_days": 817,
+      "rate": 0.136,
+      "rate_pct": 13.6,
+      "open_interest": 106009,
+      "trades": 30,
+      "financial_volume": 29166812.84
+    },
+    {
+      "ticker": "DI1N30",
+      "maturity": "2030-07-01",
+      "business_days": 879,
+      "rate": 0.13623,
+      "rate_pct": 13.623,
+      "open_interest": 165243,
+      "trades": 920,
+      "financial_volume": 193324316.37
+    },
+    {
+      "ticker": "DI1V30",
+      "maturity": "2030-10-01",
+      "business_days": 945,
+      "rate": 0.13639,
+      "rate_pct": 13.639,
+      "open_interest": 73564,
+      "trades": 59,
+      "financial_volume": 30410166.23
+    },
+    {
+      "ticker": "DI1F31",
+      "maturity": "2031-01-02",
+      "business_days": 1008,
+      "rate": 0.13662,
+      "rate_pct": 13.662,
+      "open_interest": 2900781,
+      "trades": 30093,
+      "financial_volume": 11563651084.31
+    },
+    {
+      "ticker": "DI1J31",
+      "maturity": "2031-04-01",
+      "business_days": 1069,
+      "rate": 0.13675,
+      "rate_pct": 13.675,
+      "open_interest": 120588,
+      "trades": 82,
+      "financial_volume": 45176527.62
+    },
+    {
+      "ticker": "DI1N31",
+      "maturity": "2031-07-01",
+      "business_days": 1130,
+      "rate": 0.1371,
+      "rate_pct": 13.71,
+      "open_interest": 75850,
+      "trades": 116,
+      "financial_volume": 38175317.58
+    },
+    {
+      "ticker": "DI1V31",
+      "maturity": "2031-10-01",
+      "business_days": 1196,
+      "rate": 0.1372,
+      "rate_pct": 13.72,
+      "open_interest": 49606,
+      "trades": 62,
+      "financial_volume": 13735721.68
+    },
+    {
+      "ticker": "DI1F32",
+      "maturity": "2032-01-02",
+      "business_days": 1260,
+      "rate": 0.13756,
+      "rate_pct": 13.756,
+      "open_interest": 1387011,
+      "trades": 13969,
+      "financial_volume": 4002630783.69
+    },
+    {
+      "ticker": "DI1F33",
+      "maturity": "2033-01-03",
+      "business_days": 1512,
+      "rate": 0.13817,
+      "rate_pct": 13.817,
+      "open_interest": 821849,
+      "trades": 10727,
+      "financial_volume": 1662705544.68
+    },
+    {
+      "ticker": "DI1F34",
+      "maturity": "2034-01-02",
+      "business_days": 1763,
+      "rate": 0.13851,
+      "rate_pct": 13.851,
+      "open_interest": 361515,
+      "trades": 59,
+      "financial_volume": 9563799.77
+    },
+    {
+      "ticker": "DI1F35",
+      "maturity": "2035-01-02",
+      "business_days": 2011,
+      "rate": 0.13862,
+      "rate_pct": 13.862,
+      "open_interest": 820268,
+      "trades": 7516,
+      "financial_volume": 999162567.91
+    },
+    {
+      "ticker": "DI1F36",
+      "maturity": "2036-01-02",
+      "business_days": 2260,
+      "rate": 0.13834,
+      "rate_pct": 13.834,
+      "open_interest": 109750,
+      "trades": 1040,
+      "financial_volume": 61870177.95
+    },
+    {
+      "ticker": "DI1F37",
+      "maturity": "2037-01-02",
+      "business_days": 2513,
+      "rate": 0.13849,
+      "rate_pct": 13.849,
+      "open_interest": 346953,
+      "trades": 5515,
+      "financial_volume": 312281703.99
+    },
+    {
+      "ticker": "DI1F38",
+      "maturity": "2038-01-04",
+      "business_days": 2762,
+      "rate": 0.13828,
+      "rate_pct": 13.828,
+      "open_interest": 54779,
+      "trades": 18,
+      "financial_volume": 1038043.13
+    },
+    {
+      "ticker": "DI1F39",
+      "maturity": "2039-01-03",
+      "business_days": 3013,
+      "rate": 0.138,
+      "rate_pct": 13.8,
+      "open_interest": 46777
+    },
+    {
+      "ticker": "DI1F40",
+      "maturity": "2040-01-02",
+      "business_days": 3264,
+      "rate": 0.13782,
+      "rate_pct": 13.782,
+      "open_interest": 48694
+    },
+    {
+      "ticker": "DI1F41",
+      "maturity": "2041-01-02",
+      "business_days": 3514,
+      "rate": 0.13773,
+      "rate_pct": 13.773,
+      "open_interest": 24632
+    }
+  ]
+}
